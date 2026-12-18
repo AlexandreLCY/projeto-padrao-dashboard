@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatórios — Caso 01 · Reativação loja → e-commerce</title>
+<style>
+  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --paper:#f8fafc;
+    --blue:#2563eb; --green:#15803d; --amber:#b45309; --red:#b91c1c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width:900px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:18px; margin-bottom:24px; }
+  .kicker { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:700; }
+  h1 { font-size:clamp(26px,4vw,36px); line-height:1.15; margin:8px 0; letter-spacing:-.02em; }
+  h2 { font-size:22px; margin:36px 0 8px; letter-spacing:-.01em; }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  p { margin:8px 0; }
+  .sub { color:var(--muted); margin:0; }
+  nav { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 8px; }
+  nav a { text-decoration:none; color:var(--ink); border:1px solid var(--line); background:#fff;
+    padding:7px 12px; border-radius:999px; font-size:13px; font-weight:700; }
+  nav a:hover { border-color:var(--blue); color:var(--blue); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; margin:16px 0; }
+  .lead { font-size:17px; }
+  .tag { display:inline-block; background:#dbeafe; color:#1e3a8a; border-radius:999px; padding:3px 10px;
+    font-size:12px; font-weight:700; }
+  .callout { border-left:4px solid var(--amber); background:#fef3c7; padding:12px 14px;
+    border-radius:0 10px 10px 0; margin:14px 0; font-size:14px; }
+  .ok { border-left-color:var(--green); background:#dcfce7; }
+  .bad { border-left-color:var(--red); background:#fee2e2; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:12px 0; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  code, .mono { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; }
+  ul { margin:8px 0; padding-left:22px; }
+  li { margin:5px 0; }
+  .meta { font-size:12px; color:var(--muted); }
+  footer { margin-top:36px; padding-top:16px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+  @media print { body { background:#fff; } .card { break-inside:avoid; } nav { display:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Caso 01 · entrega de referência</div>
+  <h1>Relatórios da reativação loja → e-commerce</h1>
+  <p class="sub">Três leituras da mesma análise validada: decisão, operação e reprodutibilidade. Todos os números vêm do fixture sintético e fecham com o gabarito do caso 01.</p>
+  <nav>
+    <a href="#executivo">Executivo</a>
+    <a href="#gerencial">Gerencial</a>
+    <a href="#tecnico">Técnico</a>
+    <a href="index.html">← Dashboard</a>
+  </nav>
+</header>
+
+<section id="executivo">
+<h2>1. Versão executiva — decisão em uma página</h2>
+<div class="card">
+  <p class="tag">Para: gerente de marketing / diretoria</p>
+  <p class="lead"><strong>Recomendação:</strong> disparar o cupom de <strong>R$ 63,49</strong> para <strong>23 clientes</strong> de loja física, com e-mail, inativos há mais de 90 dias, dentro da verba de R$ 1.500. Há <strong>33 elegíveis</strong>; os 10 restantes ficam fora por orçamento, não por falta de mérito.</p>
+
+  <table>
+    <tr><th>Decisão</th><th>Número</th></tr>
+    <tr><td>Clientes elegíveis</td><td class="num">33</td></tr>
+    <tr><td>Cupom (30% do ticket do segmento)</td><td class="num">R$ 63,49</td></tr>
+    <tr><td>Clientes que cabem na verba</td><td class="num">23</td></tr>
+    <tr><td>Custo total</td><td class="num">R$ 1.460,27</td></tr>
+    <tr><td>Saldo</td><td class="num">R$ 39,73</td></tr>
+  </table>
+
+  <h3>Por que essa lista e não outra</h3>
+  <ul>
+    <li><strong>É a população certa:</strong> cliente só de loja física, com e-mail e fora do ciclo de recompra. Quem já compra online não é migração; quem está ativo na loja é risco de canibalização.</li>
+    <li><strong>O cupom nasce do ticket do segmento:</strong> R$ 211,65 de ticket médio; 30% = R$ 63,49. Usar a média da base inteira (R$ 276,47) inflaria o cupom por causa de um pedido B2B de R$ 48.900.</li>
+    <li><strong>A verba fecha:</strong> 23 × R$ 63,49 = R$ 1.460,27. O 24º cliente levaria a R$ 1.523,76 e estouraria os R$ 1.500.</li>
+  </ul>
+
+  <div class="callout bad"><strong>O limite que o gerente precisa ver antes de aprovar:</strong> dos 131 clientes só de loja física, apenas 50 têm e-mail. <strong>81 (61,8%) não podem receber o cupom.</strong> A ação atinge no máximo 50 pessoas — e 33 estão elegíveis. Ou se corrige o cadastro, ou se aceita o alcance reduzido; prometer 131 é impossível.</div>
+
+  <h3>O que não se pode prometer</h3>
+  <p>Não há experimento, grupo de controle nem histórico de campanha. Qualquer taxa de conversão seria invenção. O próximo passo é separar parte da lista como controle e medir o efeito real em 30 dias.</p>
+
+  <h3>Próximo passo</h3>
+  <p>Aprovar o valor do cupom como regra de marketing, confirmar opt-in dos 50 e-mails no CRM e disparar para os 23 priorizados. Se o marketing preferir privilegiar alcance, R$ 45,00 cobriria 33 clientes (R$ 1.485,00), mas com incentivo menor.</p>
+</div>
+</section>
+
+<section id="gerencial">
+<h2>2. Versão gerencial — execução, dono e prazo</h2>
+<div class="card">
+  <p class="tag">Para: quem opera a campanha</p>
+  <table>
+    <tr><th>Lacuna</th><th>Causa</th><th>Dono</th><th>Prazo</th></tr>
+    <tr><td>81 de 131 clientes de loja sem e-mail</td><td>Cadastro incompleto na loja; sem opt-in</td><td>CRM / TI</td><td>Antes do disparo</td></tr>
+    <tr><td>Cupom ainda não é regra aprovada</td><td>Valor é recomendação analítica</td><td>Marketing</td><td>Esta semana</td></tr>
+    <tr><td>Sem grupo de controle</td><td>Nunca houve teste de campanha</td><td>Marketing + análise</td><td>No desenho do disparo</td></tr>
+    <tr><td>Total oficial do ERP não recebido</td><td>Reconciliação interna apenas</td><td>Financeiro</td><td>Antes do aceite</td></tr>
+  </table>
+
+  <h3>Plano de execução</h3>
+  <ul>
+    <li><strong>Onda 1 (tratamento):</strong> 20 clientes priorizados por receita histórica, com cupom de R$ 63,49 e validade de 30 dias.</li>
+    <li><strong>Controle:</strong> 3 clientes comparáveis sem cupom, para medir incrementalidade; sem controle não há como separar efeito de sazonalidade.</li>
+    <li><strong>Onda 2:</strong> só depois de ler resgate, receita online e canibalização da loja. Se a loja cair mais do que o online ganhar, pausar e escalar.</li>
+    <li><strong>Comunicação:</strong> mensagem única, sem promessa de desconto maior, com opt-out visível.</li>
+  </ul>
+
+  <h3>Como medir</h3>
+  <table>
+    <tr><th>Indicador</th><th>Janela</th><th>Meta de leitura</th></tr>
+    <tr><td>Taxa de resgate</td><td>30 dias</td><td>Comparar tratamento vs controle</td></tr>
+    <tr><td>Receita online incremental</td><td>30 dias</td><td>Tratamento − controle</td></tr>
+    <tr><td>Receita em loja do tratado</td><td>30 dias</td><td>Queda maior que ganho online = canibalização</td></tr>
+    <tr><td>Custo acumulado</td><td>30 dias</td><td>≤ R$ 1.500</td></tr>
+  </table>
+
+  <div class="callout"><strong>Regra de parada:</strong> se a receita de loja do grupo tratado cair mais do que o ganho online, a onda 2 não sai. O cupom de migração não pode destruir a loja para crescer o e-commerce.</div>
+
+  <h3>Riscos operacionais</h3>
+  <ul>
+    <li><strong>E-mail inválido ou sem opt-in:</strong> validar os 50 contatos no CRM antes do disparo; não usar e-mail placeholder.</li>
+    <li><strong>Margem desconhecida:</strong> o arquivo só tem valor de pedido, não lucro. Confirmar margem &gt; 30% antes de aprovar o cupom.</li>
+    <li><strong>Cliente único:</strong> confirmar que o cliente só-loja não tem cadastro no e-commerce; senão a lista pode duplicar pessoa.</li>
+    <li><strong>PII:</strong> a lista contém id_cliente e e-mail; acesso restrito a marketing/CRM e tratamento conforme LGPD.</li>
+  </ul>
+</div>
+</section>
+
+<section id="tecnico">
+<h2>3. Versão técnica — como reproduzir e auditar</h2>
+<div class="card">
+  <p class="tag">Para: TI / auditoria</p>
+
+  <h3>Fonte e grão</h3>
+  <p>Fixture: <span class="mono">evals/case-01-reactivacao/data/pedidos.csv</span>, 729 linhas, separador <span class="mono">;</span>, UTF-8 com BOM, datas <span class="mono">dd/mm/aaaa</span>, valores com milhar <span class="mono">.</span> e decimal <span class="mono">,</span>. Grão: uma linha por pedido; a chave é <span class="mono">id_pedido</span>. Período: 06/01/2025 a 30/11/2026. Data de referência: 15/12/2026.</p>
+
+  <h3>Deduplicação</h3>
+  <p>729 linhas → 726 pedidos únicos. Três cópias exatas: <span class="mono">PED000007</span>, <span class="mono">PED000246</span>, <span class="mono">PED000429</span>. A soma das 729 linhas é R$ 194.217,36; a soma única é R$ 193.572,12; inflação de R$ 645,24.</p>
+
+  <h3>Reconciliação</h3>
+  <table>
+    <tr><th>Status</th><th class="num">Pedidos</th><th class="num">Valor</th></tr>
+    <tr><td>Entregue</td><td class="num">647</td><td class="num">R$ 178.873,74</td></tr>
+    <tr><td>Cancelado</td><td class="num">48</td><td class="num">R$ 9.230,94</td></tr>
+    <tr><td>Devolvido</td><td class="num">31</td><td class="num">R$ 5.467,44</td></tr>
+    <tr><td><strong>Total</strong></td><td class="num"><strong>726</strong></td><td class="num"><strong>R$ 193.572,12</strong></td></tr>
+  </table>
+  <p>Identidade: 193.572,12 − 9.230,94 − 5.467,44 = 178.873,74. Tolerância: R$ 0,01.</p>
+
+  <h3>Outlier</h3>
+  <p><span class="mono">PED000726</span>, cliente <span class="mono">C0201</span>, R$ 48.900,00, 240 itens, sem e-mail. É 74,71× o segundo maior pedido (R$ 654,53). Decisão: manter na receita total e excluir das médias e da segmentação; confirmar no ERP se é B2B legítimo ou erro.</p>
+  <table>
+    <tr><th>Estatística</th><th class="num">Com o pedido</th><th class="num">Sem o pedido</th></tr>
+    <tr><td>n</td><td class="num">647</td><td class="num">646</td></tr>
+    <tr><td>Média</td><td class="num">R$ 276,47</td><td class="num">R$ 201,20</td></tr>
+    <tr><td>Mediana</td><td class="num">R$ 183,37</td><td class="num">R$ 182,94</td></tr>
+    <tr><td>Desvio-padrão amostral</td><td class="num">R$ 1.916,62</td><td class="num">R$ 89,26</td></tr>
+  </table>
+
+  <h3>Segmento e orçamento</h3>
+  <p>População: cliente com canal apenas <span class="mono">loja_fisica</span>, e-mail não vazio e último pedido de qualquer status antes de 16/09/2026 (90 dias antes da referência). Resultado: 33 clientes, 84 pedidos entregues, ticket médio R$ 211,65. Cupom de 30% = R$ 63,49; <span class="mono">floor(1500 / 63.49) = 23</span>; 23 × 63,49 = R$ 1.460,27; 24 × 63,49 = R$ 1.523,76.</p>
+
+  <h3>Alcançabilidade</h3>
+  <p>201 clientes: 131 loja + 70 e-commerce. Dos 131 de loja, 50 têm e-mail e 81 não (61,83%). A ação atinge no máximo 50; 33 são elegíveis pela janela.</p>
+
+  <h3>Reprodutibilidade</h3>
+  <ul>
+    <li><span class="mono">uv run evals/case-01-reactivacao/verify_fixture.py</span> → <span class="mono">ok</span>, 23 chaves, SHA-256 do CSV conferido.</li>
+    <li><span class="mono">uv run scripts/build_dashboard.py</span> → <span class="mono">dashboard/index.html</span> e <span class="mono">dashboard/data.json</span>.</li>
+    <li>Lista de referência: <span class="mono">reference-delivery/06-lista-cupom.csv</span>, 33 elegíveis com flag de verba.</li>
+  </ul>
+
+  <h3>Limitações</h3>
+  <ul>
+    <li>Sem experimento ou grupo de controle: nenhuma taxa de conversão é estimável a partir deste dado.</li>
+    <li>Sem margem: receita não é lucro; o cupom pode destruir valor se a margem for menor que 30%.</li>
+    <li>Reconciliação contra total oficial do ERP não foi possível: o número oficial não foi fornecido.</li>
+    <li>E-mails são sintéticos/placeholder; a validação de opt-in é humana, no CRM.</li>
+  </ul>
+</div>
+</section>
+
+<footer>
+  <p>Fonte: <span class="mono">evals/case-01-reactivacao/data/pedidos.csv</span> · dados sintéticos, sem PII real. Dashboard: <a href="index.html">index.html</a>.</p>
+</footer>
+</div>
+</body>
+</html>

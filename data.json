@@ -1,0 +1,433 @@
+{
+  "generated_from": "evals/case-01-reactivacao/data/pedidos.csv",
+  "reference_date": "2026-12-15",
+  "churn_days": 90,
+  "rows": 729,
+  "orders_unique": 726,
+  "duplicates": {
+    "count": 3,
+    "ids": [
+      "PED000007",
+      "PED000246",
+      "PED000429"
+    ],
+    "inflation": 645.24
+  },
+  "period": {
+    "start": "2025-01-06",
+    "end": "2026-11-30"
+  },
+  "revenue": {
+    "gross": 193572.12,
+    "cancelled": 9230.94,
+    "returned": 5467.44,
+    "net": 178873.74,
+    "identity_gap": 0.0
+  },
+  "status": {
+    "entregue": {
+      "label": "Entregues",
+      "orders": 647,
+      "revenue": 178873.74
+    },
+    "cancelado": {
+      "label": "Cancelados",
+      "orders": 48,
+      "revenue": 9230.94
+    },
+    "devolvido": {
+      "label": "Devolvidos",
+      "orders": 31,
+      "revenue": 5467.44
+    }
+  },
+  "customers": {
+    "total": 201,
+    "loja": 131,
+    "ecommerce": 70,
+    "loja_email": 50,
+    "loja_no_email": 81,
+    "unreachable_pct": 61.832061068702295
+  },
+  "outlier": {
+    "order": "PED000726",
+    "customer": "C0201",
+    "value": 48900.0,
+    "items": 240,
+    "second_value": 654.53,
+    "ratio": 74.71009732174232,
+    "with": {
+      "n": 647,
+      "mean": 276.47,
+      "median": 183.37,
+      "stdev": 1916.62
+    },
+    "without": {
+      "n": 646,
+      "mean": 201.2,
+      "median": 182.94,
+      "stdev": 89.26
+    }
+  },
+  "segment": {
+    "cutoff": "2026-09-16",
+    "customers": 33,
+    "delivered_orders": 84,
+    "mean_ticket": 211.6495238095238,
+    "coupon": 63.49,
+    "budget": 1500.0,
+    "affordable": 23,
+    "cost": 1460.27,
+    "next_slot_cost": 1523.76
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "revenue": 3903.76,
+      "orders": 19
+    },
+    {
+      "month": "2025-02",
+      "revenue": 4508.29,
+      "orders": 20
+    },
+    {
+      "month": "2025-03",
+      "revenue": 5391.14,
+      "orders": 30
+    },
+    {
+      "month": "2025-04",
+      "revenue": 6703.58,
+      "orders": 33
+    },
+    {
+      "month": "2025-05",
+      "revenue": 5259.89,
+      "orders": 25
+    },
+    {
+      "month": "2025-06",
+      "revenue": 4963.56,
+      "orders": 28
+    },
+    {
+      "month": "2025-07",
+      "revenue": 4676.11,
+      "orders": 24
+    },
+    {
+      "month": "2025-08",
+      "revenue": 4894.24,
+      "orders": 26
+    },
+    {
+      "month": "2025-09",
+      "revenue": 5841.83,
+      "orders": 29
+    },
+    {
+      "month": "2025-10",
+      "revenue": 8641.62,
+      "orders": 39
+    },
+    {
+      "month": "2025-11",
+      "revenue": 6624.33,
+      "orders": 33
+    },
+    {
+      "month": "2025-12",
+      "revenue": 6397.71,
+      "orders": 30
+    },
+    {
+      "month": "2026-01",
+      "revenue": 5297.98,
+      "orders": 26
+    },
+    {
+      "month": "2026-02",
+      "revenue": 5073.95,
+      "orders": 23
+    },
+    {
+      "month": "2026-03",
+      "revenue": 52464.13,
+      "orders": 21
+    },
+    {
+      "month": "2026-04",
+      "revenue": 5997.04,
+      "orders": 29
+    },
+    {
+      "month": "2026-05",
+      "revenue": 7393.43,
+      "orders": 38
+    },
+    {
+      "month": "2026-06",
+      "revenue": 4400.06,
+      "orders": 23
+    },
+    {
+      "month": "2026-07",
+      "revenue": 5636.35,
+      "orders": 28
+    },
+    {
+      "month": "2026-08",
+      "revenue": 4789.12,
+      "orders": 28
+    },
+    {
+      "month": "2026-09",
+      "revenue": 6400.21,
+      "orders": 32
+    },
+    {
+      "month": "2026-10",
+      "revenue": 6788.18,
+      "orders": 33
+    },
+    {
+      "month": "2026-11",
+      "revenue": 6827.23,
+      "orders": 30
+    }
+  ],
+  "eligible": [
+    {
+      "id": "C0089",
+      "days_inactive": 173,
+      "orders": 6,
+      "revenue": 1418.59,
+      "ticket": 236.43166666666667
+    },
+    {
+      "id": "C0107",
+      "days_inactive": 254,
+      "orders": 6,
+      "revenue": 1392.15,
+      "ticket": 232.025
+    },
+    {
+      "id": "C0052",
+      "days_inactive": 351,
+      "orders": 5,
+      "revenue": 1183.4,
+      "ticket": 236.68
+    },
+    {
+      "id": "C0086",
+      "days_inactive": 402,
+      "orders": 4,
+      "revenue": 1154.73,
+      "ticket": 288.6825
+    },
+    {
+      "id": "C0023",
+      "days_inactive": 106,
+      "orders": 5,
+      "revenue": 1005.87,
+      "ticket": 201.174
+    },
+    {
+      "id": "C0027",
+      "days_inactive": 91,
+      "orders": 4,
+      "revenue": 933.13,
+      "ticket": 233.2825
+    },
+    {
+      "id": "C0091",
+      "days_inactive": 303,
+      "orders": 3,
+      "revenue": 894.07,
+      "ticket": 298.0233333333333
+    },
+    {
+      "id": "C0114",
+      "days_inactive": 382,
+      "orders": 4,
+      "revenue": 867.21,
+      "ticket": 216.8025
+    },
+    {
+      "id": "C0070",
+      "days_inactive": 199,
+      "orders": 4,
+      "revenue": 783.64,
+      "ticket": 195.91
+    },
+    {
+      "id": "C0047",
+      "days_inactive": 484,
+      "orders": 4,
+      "revenue": 770.9,
+      "ticket": 192.725
+    },
+    {
+      "id": "C0028",
+      "days_inactive": 291,
+      "orders": 3,
+      "revenue": 763.57,
+      "ticket": 254.52333333333334
+    },
+    {
+      "id": "C0046",
+      "days_inactive": 212,
+      "orders": 3,
+      "revenue": 703.35,
+      "ticket": 234.45
+    },
+    {
+      "id": "C0003",
+      "days_inactive": 236,
+      "orders": 3,
+      "revenue": 696.8,
+      "ticket": 232.26666666666668
+    },
+    {
+      "id": "C0013",
+      "days_inactive": 268,
+      "orders": 3,
+      "revenue": 661.05,
+      "ticket": 220.35
+    },
+    {
+      "id": "C0059",
+      "days_inactive": 114,
+      "orders": 4,
+      "revenue": 634.08,
+      "ticket": 158.52
+    },
+    {
+      "id": "C0127",
+      "days_inactive": 630,
+      "orders": 3,
+      "revenue": 597.73,
+      "ticket": 199.24333333333334
+    },
+    {
+      "id": "C0125",
+      "days_inactive": 134,
+      "orders": 2,
+      "revenue": 428.12,
+      "ticket": 214.06
+    },
+    {
+      "id": "C0008",
+      "days_inactive": 358,
+      "orders": 2,
+      "revenue": 365.04,
+      "ticket": 182.52
+    },
+    {
+      "id": "C0017",
+      "days_inactive": 232,
+      "orders": 2,
+      "revenue": 337.62,
+      "ticket": 168.81
+    },
+    {
+      "id": "C0010",
+      "days_inactive": 481,
+      "orders": 2,
+      "revenue": 300.85,
+      "ticket": 150.425
+    },
+    {
+      "id": "C0112",
+      "days_inactive": 697,
+      "orders": 1,
+      "revenue": 218.34,
+      "ticket": 218.34
+    },
+    {
+      "id": "C0048",
+      "days_inactive": 303,
+      "orders": 1,
+      "revenue": 207.91,
+      "ticket": 207.91
+    },
+    {
+      "id": "C0045",
+      "days_inactive": 564,
+      "orders": 1,
+      "revenue": 188.24,
+      "ticket": 188.24
+    },
+    {
+      "id": "C0004",
+      "days_inactive": 658,
+      "orders": 1,
+      "revenue": 187.13,
+      "ticket": 187.13
+    },
+    {
+      "id": "C0068",
+      "days_inactive": 259,
+      "orders": 1,
+      "revenue": 173.89,
+      "ticket": 173.89
+    },
+    {
+      "id": "C0080",
+      "days_inactive": 442,
+      "orders": 1,
+      "revenue": 171.38,
+      "ticket": 171.38
+    },
+    {
+      "id": "C0044",
+      "days_inactive": 525,
+      "orders": 1,
+      "revenue": 157.51,
+      "ticket": 157.51
+    },
+    {
+      "id": "C0079",
+      "days_inactive": 299,
+      "orders": 1,
+      "revenue": 136.57,
+      "ticket": 136.57
+    },
+    {
+      "id": "C0057",
+      "days_inactive": 248,
+      "orders": 1,
+      "revenue": 119.52,
+      "ticket": 119.52
+    },
+    {
+      "id": "C0126",
+      "days_inactive": 523,
+      "orders": 1,
+      "revenue": 110.39,
+      "ticket": 110.39
+    },
+    {
+      "id": "C0117",
+      "days_inactive": 548,
+      "orders": 1,
+      "revenue": 108.65,
+      "ticket": 108.65
+    },
+    {
+      "id": "C0090",
+      "days_inactive": 611,
+      "orders": 1,
+      "revenue": 107.13,
+      "ticket": 107.13
+    },
+    {
+      "id": "C0120",
+      "days_inactive": 666,
+      "orders": 0,
+      "revenue": 0.0,
+      "ticket": 0.0
+    }
+  ]
+}
